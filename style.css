@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    width: 80%;
+    margin: 0 auto;
+    height: 100vh;
+}
+
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.5rem;
+    /*border-bottom: 1px blue solid;*/ /*Gave it a JS inline styling for the purpose of Darkmode toggle*/
+}
+
+.head-div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+h1{
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 20px;
+}
+
+svg{
+    margin-top: 20px;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.content-div{
+    text-align: center;
+    align-content: center;
+    margin-top: 120px;
+}
+
+.result,
+.choices,
+.scores {
+    margin-top: 10px;
+}
+
+.scores{
+    margin-bottom: 30px;
+}
+
+.icon-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 20px;
+}
+
+.red {
+    font-size: 60px;
+    cursor: pointer;
+    background-color: red;
+    border-radius: 50%;
+    padding: 2.5rem;
+    border: none;
+}
+
+.green {
+    font-size: 60px;
+    cursor: pointer;
+    background-color: green;
+    border-radius: 50%;
+    padding: 2.5rem;
+    border: none;
+}
+
+.blue {
+    font-size: 60px;
+    cursor: pointer;
+    background-color: blue;
+    border-radius: 50%;
+    padding: 2.5rem;
+    border: none;
+}
+
+.play-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 20px;
+}
+
+.icon-reset {
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: white;
+    padding: 0.8rem 1rem;
+    font-weight: 700;
+    border: none;
+}
+
+.auto-play {
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: #28a745;
+    color: white;
+    padding: 0.8rem 1rem;
+    font-weight: 700;
+    border: none;
+}
+
+footer {
+    text-align: center;
+    font-size: small;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    z-index: 1000;
+    position: fixed;
+    padding: 20px 0;
+    /*background-color: white;*/ /*Gave it a JS inline styling for the purpose of Darkmode toggle*/
+    box-shadow: 0 -2px 4px rgba(0, 0, 0.1);
+}
+
+@media (max-width: 400px) {
+
+    body{
+        font-size: 12px;
+    }
+    .heading{
+        gap: 1.5rem;
+    }
+
+    h1{
+        font-size: 1rem;
+    }
+
+    svg{
+        width: 20px;
+    }
+
+    .red, .green, .blue{
+        padding: 2rem;
+    }
+}
