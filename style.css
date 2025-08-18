@@ -48,14 +48,25 @@ svg{
     margin-top: 120px;
 }
 
-.result,
-.choices,
-.scores {
-    margin-top: 10px;
+.result-div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 20px;
 }
 
+.result-display{
+    padding: 0.5rem 0.8rem;
+    background-color: gray;
+    border-radius: 4px;
+    color: white;
+    font-weight:800;
+}
+
+
 .scores{
-    margin-bottom: 30px;
+    margin: 20px 0;
 }
 
 .icon-div{
@@ -101,20 +112,10 @@ svg{
     margin-top: 20px;
 }
 
-.icon-reset {
+.icon-reset, .auto-play {
     cursor: pointer;
     border-radius: 5px;
-    background-color: #007bff;
-    color: white;
-    padding: 0.8rem 1rem;
-    font-weight: 700;
-    border: none;
-}
-
-.auto-play {
-    cursor: pointer;
-    border-radius: 5px;
-    background-color: #28a745;
+    background-color: #6c757d;
     color: white;
     padding: 0.8rem 1rem;
     font-weight: 700;
@@ -153,5 +154,9 @@ footer {
 
     .red, .green, .blue{
         padding: 2rem;
+    }
+
+    .result-div {
+        gap: 2rem;   
     }
 }

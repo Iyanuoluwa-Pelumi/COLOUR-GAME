@@ -38,8 +38,8 @@ function playGame(playerChoice) {
     localStorage.setItem('score', JSON.stringify(score));
 
     // Update Displays
-    document.querySelector('.choices').textContent = `You picked: ${playerChoice} | Computer picked: ${computerChoice}`;
-    document.querySelector('.result').textContent = result;
+    document.querySelector('.choices').innerHTML = `You picked: ${playerChoice} <br/> Computer picked: ${computerChoice}`;
+    document.querySelector('.result').innerHTML = ` <p class="result-display">${result}<p/>`;
     updateScoreDisplay();
 }
 
